@@ -19,7 +19,7 @@
 
 I architect and ship **high-reliability enterprise software, real-time web platforms, and AI-driven systems** — turning complex business workflows into fast, clean, production-grade products.
 
-- **Building** — **[Numetrix Suite](https://numetrix.org)** (CRM, HR & Payroll, Offline-First POS, Corporate Webmail), **Mihəng AI**, and **AtaPack ERP**
+- **Building** — **[Numetrix Suite](https://numetrix.org)** (CRM, HR & Payroll, Offline-First POS, Corporate Webmail) and **Mihəng AI**
 - **Engineering Focus** — High-throughput backends, database architecture, security hardening, and zero-downtime cloud deployments
 - **Philosophy** — *"Behind every bug, there's a lesson. Ship fast, measure everything, optimize relentlessly."*
 
@@ -30,7 +30,7 @@ I architect and ship **high-reliability enterprise software, real-time web platf
 ### `02 //` Flagship Systems
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/ecosystem.png" alt="Featured Systems — Numetrix, Miheng AI, AtaPack ERP" width="100%" />
+  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/ecosystem.png?v=4" alt="Featured Systems — Numetrix & Miheng AI" width="100%" />
 </div>
 
 <div align="center">
