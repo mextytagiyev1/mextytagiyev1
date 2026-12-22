@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/hero-banner.svg?v=2" alt="Mehti Taghiyev — Systems Architect & Full-Stack Engineer" width="100%" />
+  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/hero-banner.png" alt="Mehti Taghiyev — Systems Architect & Full-Stack Engineer" width="100%" />
 
   <br/><br/>
 
@@ -12,7 +12,7 @@
 
 <br/>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/neon-divider.svg?v=2" alt="" width="100%" />
+  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/neon-divider.png" alt="" width="100%" />
 </div>
 
 ### `01 //` About Me
@@ -24,17 +24,17 @@ I architect and ship **high-reliability enterprise software, real-time web platf
 - **Philosophy** — *"Behind every bug, there's a lesson. Ship fast, measure everything, optimize relentlessly."*
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/neon-divider.svg?v=2" alt="" width="100%" />
+  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/neon-divider.png" alt="" width="100%" />
 </div>
 
 ### `02 //` Flagship Systems
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/ecosystem.svg?v=2" alt="Featured Systems — Numetrix, Miheng AI, AtaPack ERP" width="100%" />
+  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/ecosystem.png" alt="Featured Systems — Numetrix, Miheng AI, AtaPack ERP" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/neon-divider.svg?v=2" alt="" width="100%" />
+  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/neon-divider.png" alt="" width="100%" />
 </div>
 
 ### `03 //` Core Stack & Infrastructure
@@ -44,14 +44,14 @@ I architect and ship **high-reliability enterprise software, real-time web platf
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/neon-divider.svg?v=2" alt="" width="100%" />
+  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/neon-divider.png" alt="" width="100%" />
 </div>
 
 ### `04 //` GitHub Telemetry
 
 <div align="center">
   <img height="168" src="https://github-readme-stats.vercel.app/api?username=mextytagiyev1&show_icons=true&theme=tokyonight&hide_border=false&border_color=00F5D4&bg_color=090E1A&title_color=00F5D4&icon_color=C084FC&text_color=CBD5E1&count_private=true" alt="GitHub Stats" />
-  <img height="168" src="https://streak-stats.demolab.com/?user=mextytagiyev1&theme=tokyonight&hide_border=false&border=C084FC&background=090E1A&ring=00F5D4&fire=C084FC&currStreakLabel=00F5D4" alt="GitHub Streak" />
+  <img height="168" src="https://streak-stats.demolab.com/?user=mextytagiyev1&theme=tokyonight&hide_border=false&border_color=C084FC&background=090E1A&ring=00F5D4&fire=C084FC&currStreakLabel=00F5D4" alt="GitHub Streak" />
 </div>
 
 <br/>
@@ -65,6 +65,6 @@ I architect and ship **high-reliability enterprise software, real-time web platf
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/neon-divider.svg?v=2" alt="" width="100%" />
+  <img src="https://raw.githubusercontent.com/mextytagiyev1/mextytagiyev1/main/assets/neon-divider.png" alt="" width="100%" />
   <sub>Crafted with ⚡ by <strong>Mehti Taghiyev</strong> • <a href="https://numetrix.org">numetrix.org</a></sub>
 </div>
