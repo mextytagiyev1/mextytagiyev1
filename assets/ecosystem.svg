@@ -8,10 +8,6 @@
       <stop offset="0%" stop-color="#A855F7"/>
       <stop offset="100%" stop-color="#EC4899"/>
     </linearGradient>
-    <linearGradient id="c3" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#34D399"/>
-      <stop offset="100%" stop-color="#00F5D4"/>
-    </linearGradient>
     <filter id="glow" x="-15%" y="-15%" width="130%" height="130%">
       <feGaussianBlur stdDeviation="2.8" result="blur"/>
       <feMerge>
@@ -21,53 +17,39 @@
     </filter>
   </defs>
 
-  <!-- Card 1 -->
+  <!-- Card 1: Numetrix Ecosystem -->
   <g transform="translate(2, 6)">
-    <rect width="292" height="176" rx="14" fill="#090E1A" stroke="#00F5D4" stroke-opacity="0.4" stroke-width="1.3"/>
-    <rect x="0" y="0" width="292" height="4" rx="2" fill="url(#c1)" filter="url(#glow)"/>
-    <text x="20" y="36" fill="#00F5D4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">01 // ENTERPRISE SUITE</text>
-    <text x="20" y="64" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700">Numetrix Ecosystem</text>
-    <text x="20" y="92" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">
-      <tspan x="20" dy="0">Unified B2B CRM, HR &amp; Payroll,</tspan>
-      <tspan x="20" dy="18">Offline-First POS &amp; Webmail Hub.</tspan>
+    <rect width="446" height="176" rx="14" fill="#090E1A" stroke="#00F5D4" stroke-opacity="0.45" stroke-width="1.4"/>
+    <rect x="0" y="0" width="446" height="4" rx="2" fill="url(#c1)" filter="url(#glow)"/>
+    <text x="24" y="38" fill="#00F5D4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">01 // ENTERPRISE SUITE</text>
+    <text x="24" y="68" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700">Numetrix Ecosystem</text>
+    <text x="24" y="96" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+      <tspan x="24" dy="0">Unified B2B CRM, HR &amp; Payroll, Offline-First POS</tspan>
+      <tspan x="24" dy="20">&amp; Corporate Webmail Hub for modern enterprises.</tspan>
     </text>
-    <rect x="20" y="134" width="54" height="24" rx="6" fill="#0F172A" stroke="#00F5D4" stroke-opacity="0.35"/>
-    <text x="47" y="150" text-anchor="middle" fill="#00F5D4" font-family="ui-monospace, monospace" font-size="11">PHP</text>
-    <rect x="82" y="134" width="66" height="24" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35"/>
-    <text x="115" y="150" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11">MySQL</text>
-    <rect x="156" y="134" width="62" height="24" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35"/>
-    <text x="187" y="150" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="11">Odoo</text>
+    <rect x="24" y="136" width="58" height="24" rx="6" fill="#0F172A" stroke="#00F5D4" stroke-opacity="0.4"/>
+    <text x="53" y="152" text-anchor="middle" fill="#00F5D4" font-family="ui-monospace, monospace" font-size="11.5">PHP</text>
+    <rect x="90" y="136" width="70" height="24" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="125" y="152" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11.5">MySQL</text>
+    <rect x="168" y="136" width="66" height="24" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="201" y="152" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="11.5">Odoo</text>
   </g>
 
-  <!-- Card 2 -->
-  <g transform="translate(314, 6)">
-    <rect width="292" height="176" rx="14" fill="#090E1A" stroke="#C084FC" stroke-opacity="0.4" stroke-width="1.3"/>
-    <rect x="0" y="0" width="292" height="4" rx="2" fill="url(#c2)" filter="url(#glow)"/>
-    <text x="20" y="36" fill="#C084FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">02 // ARTIFICIAL INTELLIGENCE</text>
-    <text x="20" y="64" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700">Mihəng AI</text>
-    <text x="20" y="92" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">
-      <tspan x="20" dy="0">Next-gen AI platform engineered in</tspan>
-      <tspan x="20" dy="18">Azerbaijan for intelligent workflows.</tspan>
+  <!-- Card 2: Miheng AI -->
+  <g transform="translate(472, 6)">
+    <rect width="446" height="176" rx="14" fill="#090E1A" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1.4"/>
+    <rect x="0" y="0" width="446" height="4" rx="2" fill="url(#c2)" filter="url(#glow)"/>
+    <text x="24" y="38" fill="#C084FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">02 // ARTIFICIAL INTELLIGENCE</text>
+    <text x="24" y="68" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700">Mihəng AI</text>
+    <text x="24" y="96" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+      <tspan x="24" dy="0">Next-gen AI platform engineered in Azerbaijan</tspan>
+      <tspan x="24" dy="20">for intelligent automation and workflows.</tspan>
     </text>
-    <rect x="20" y="134" width="90" height="24" rx="6" fill="#0F172A" stroke="#C084FC" stroke-opacity="0.35"/>
-    <text x="65" y="150" text-anchor="middle" fill="#E879F9" font-family="ui-monospace, monospace" font-size="11">TypeScript</text>
-    <rect x="118" y="134" width="76" height="24" rx="6" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.35"/>
-    <text x="156" y="150" text-anchor="middle" fill="#C084FC" font-family="ui-monospace, monospace" font-size="11">Node.js</text>
-  </g>
-
-  <!-- Card 3 -->
-  <g transform="translate(626, 6)">
-    <rect width="292" height="176" rx="14" fill="#090E1A" stroke="#34D399" stroke-opacity="0.4" stroke-width="1.3"/>
-    <rect x="0" y="0" width="292" height="4" rx="2" fill="url(#c3)" filter="url(#glow)"/>
-    <text x="20" y="36" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">03 // INDUSTRIAL ERP</text>
-    <text x="20" y="64" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700">AtaPack ERP</text>
-    <text x="20" y="92" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">
-      <tspan x="20" dy="0">Flexible packaging &amp; rotogravure</tspan>
-      <tspan x="20" dy="18">printing enterprise automation.</tspan>
-    </text>
-    <rect x="20" y="134" width="90" height="24" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.35"/>
-    <text x="65" y="150" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="11">TypeScript</text>
-    <rect x="118" y="134" width="60" height="24" rx="6" fill="#0F172A" stroke="#00F5D4" stroke-opacity="0.35"/>
-    <text x="148" y="150" text-anchor="middle" fill="#00F5D4" font-family="ui-monospace, monospace" font-size="11">ERP</text>
+    <rect x="24" y="136" width="94" height="24" rx="6" fill="#0F172A" stroke="#C084FC" stroke-opacity="0.4"/>
+    <text x="71" y="152" text-anchor="middle" fill="#E879F9" font-family="ui-monospace, monospace" font-size="11.5">TypeScript</text>
+    <rect x="126" y="136" width="80" height="24" rx="6" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.4"/>
+    <text x="166" y="152" text-anchor="middle" fill="#C084FC" font-family="ui-monospace, monospace" font-size="11.5">Node.js</text>
+    <rect x="214" y="136" width="48" height="24" rx="6" fill="#0F172A" stroke="#EC4899" stroke-opacity="0.4"/>
+    <text x="238" y="152" text-anchor="middle" fill="#F472B6" font-family="ui-monospace, monospace" font-size="11.5">AI</text>
   </g>
 </svg>
